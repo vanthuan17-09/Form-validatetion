@@ -44,6 +44,10 @@ html {
   flex-direction: column;
 }
 
+.form-group.sex{
+    flex-direction: row;
+}
+
 .form-label,
 .form-message {
   text-align: left;
@@ -103,4 +107,24 @@ html {
 
 .spacer {
   margin-top: 36px;
+}
+.gender-list {
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+
+.gender-item {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.gender-item input {
+height: 15px;
+width: 15px;
+margin-right: 6px;
+}
+.gender-item p {
+font-size: 1.3rem;
 }
